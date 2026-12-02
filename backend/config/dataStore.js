@@ -4,9 +4,10 @@ import { fileURLToPath } from 'url';
 import crypto from 'crypto';
 import { getStore } from '@netlify/blobs';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const dbFilePath = path.join(__dirname, '..', 'data', 'db.json');
+const resolvedDir = (typeof import.meta !== 'undefined' && import.meta.url)
+  ? path.dirname(fileURLToPath(import.meta.url))
+  : path.join(process.cwd(), 'backend', 'config');
+const dbFilePath = path.join(resolvedDir, '..', 'data', 'db.json');
 
 // In-memory cache (used locally; serverless refreshes from Netlify Blobs when available)
 let database = null;
