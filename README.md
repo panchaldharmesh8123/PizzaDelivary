@@ -1,16 +1,26 @@
 # 🍕 SliceHaven Gourmet Pizza Delivery & Inventory Platform
 
-> **Production-grade, full-stack pizza ordering and automated inventory management platform** with separate Admin and User roles, real-time WebSocket order tracking, Razorpay test mode integration, and scheduled low-stock email notifications via node-cron.
+> **Production-grade, full-stack pizza ordering and automated inventory management platform** with separate Admin and User roles, real-time order tracking, Razorpay test mode integration, and scheduled low-stock email notifications.
+
+### 🌐 Live Deployment & Links
+
+- **Live App (Netlify)**: [https://slicehaven-pizza-delivery.netlify.app](https://slicehaven-pizza-delivery.netlify.app)
+- **Customer Login**: [https://slicehaven-pizza-delivery.netlify.app/login](https://slicehaven-pizza-delivery.netlify.app/login)
+- **Admin Portal**: [https://slicehaven-pizza-delivery.netlify.app/admin/login](https://slicehaven-pizza-delivery.netlify.app/admin/login)
+- **GitHub Repository**: [https://github.com/panchaldharmesh8123/PizzaDelivary](https://github.com/panchaldharmesh8123/PizzaDelivary)
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/b436dbd0-3fb4-40dd-b502-244025d6a675/deploy-status)](https://app.netlify.com/projects/slicehaven-pizza-delivery/deploys)
 
 ---
 
 ## 🛠️ Tech Stack & Architecture
 
 - **Frontend**: React 18, React Router DOM 6, Tailwind CSS, Lucide Icons, Socket.IO Client, Vite
-- **Backend**: Node.js, Express.js, Socket.IO (WebSockets), Nodemailer, Node-cron, Razorpay SDK
-- **Database**: Dual-engine architecture with **MongoDB (Mongoose)** and automatic fallback to an atomic JSON data store (`data/db.json`)
+- **Backend**: Node.js, Express.js, Socket.IO (WebSockets locally + polling fallback in serverless), Nodemailer, Node-cron, Razorpay SDK
+- **Serverless Deployment**: Netlify Functions (`netlify/functions/api.mjs`, `netlify/functions/inventory-audit.mjs`) + **Netlify Blobs** persistence
+- **Database**: Multi-engine architecture supporting **MongoDB (Mongoose)**, **Netlify Blobs** (`@netlify/blobs`), and local JSON data store (`data/db.json`)
 - **Payment Gateway**: **Razorpay Test Mode** (`razorpay` Node.js SDK + Interactive official Razorpay modal)
-- **Automated Scheduling**: **node-cron** background job monitoring ingredient safety thresholds
+- **Automated Scheduling**: **node-cron** (local) & **Netlify Scheduled Functions** (production) monitoring ingredient safety thresholds
 - **Email Service**: **Nodemailer** with Ethereal instant test-account previews & clickable verification/reset links
 
 ---

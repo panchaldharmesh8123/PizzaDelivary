@@ -2,6 +2,11 @@
   "name": "pizza-delivery-platform",
   "version": "1.0.0",
   "description": "Production-Grade Pizza Delivery & Inventory Management Platform",
+  "homepage": "https://slicehaven-pizza-delivery.netlify.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/panchaldharmesh8123/PizzaDelivary.git"
+  },
   "scripts": {
     "start": "node backend/server.js",
     "server": "node backend/server.js",
