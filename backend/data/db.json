@@ -1,0 +1,463 @@
+{
+  "users": [
+    {
+      "_id": "usr_3aa21a91-b55",
+      "id": "usr_3aa21a91-b55",
+      "name": "SliceHaven Admin",
+      "email": "admin@slicehaven.com",
+      "password": "$2a$10$PV.pOYgF4XnBOlQIhPU3X.RB8YD3D75n0jHV4bYVOUPROeHB9V3s2",
+      "role": "admin",
+      "isVerified": true,
+      "verificationToken": null,
+      "resetPasswordToken": null,
+      "resetPasswordExpires": null,
+      "createdAt": "2026-11-19T05:00:19.938Z",
+      "updatedAt": "2026-11-19T05:00:19.938Z"
+    },
+    {
+      "_id": "usr_d698023c-d1a",
+      "id": "usr_d698023c-d1a",
+      "name": "John Doe",
+      "email": "user@slicehaven.com",
+      "password": "$2a$10$Ad/GDv9jYPHDQbOCcn3fG.5amRToQUOwy9jYkfXhO7FTWIoR5B.KO",
+      "role": "user",
+      "isVerified": true,
+      "verificationToken": null,
+      "resetPasswordToken": null,
+      "resetPasswordExpires": null,
+      "createdAt": "2026-11-19T05:00:20.007Z",
+      "updatedAt": "2026-11-19T05:00:20.007Z"
+    }
+  ],
+  "pizzas": [
+    {
+      "_id": "pza_8d11282e-4",
+      "name": "Margherita Rustica",
+      "description": "Classic artisanal pie with San Marzano marinara, fresh mozzarella slices, aromatic sweet basil, and extra virgin olive oil.",
+      "price": 320,
+      "category": "Veg",
+      "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=800&q=80",
+      "ingredients": [
+        "San Marzano Marinara",
+        "Fresh Mozzarella",
+        "Sweet Basil",
+        "Olive Oil"
+      ],
+      "base": "Classic Thin Crust",
+      "sauce": "San Marzano Classic Marinara",
+      "cheese": "Premium Shredded Mozzarella",
+      "veggies": [
+        "Slow-Roasted Cherry Tomatoes"
+      ],
+      "rating": 4.9,
+      "isPopular": true,
+      "createdAt": "2026-11-19T05:00:20.024Z",
+      "updatedAt": "2026-11-19T05:00:20.025Z"
+    },
+    {
+      "_id": "pza_52969f27-0",
+      "name": "Farmhouse Garden Feast",
+      "description": "Loaded harvest of crisp bell peppers, sautéed button mushrooms, sweet red onions, and golden corn over rich cheese blend.",
+      "price": 399,
+      "category": "Veg",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+      "ingredients": [
+        "Bell Peppers",
+        "Mushrooms",
+        "Red Onions",
+        "Sweet Corn",
+        "Mozzarella"
+      ],
+      "base": "Fresh Pan Crust",
+      "sauce": "San Marzano Classic Marinara",
+      "cheese": "Premium Shredded Mozzarella",
+      "veggies": [
+        "Crisp Bell Peppers",
+        "Butter-Sautéed Mushrooms",
+        "Red Onions & Shallots",
+        "Golden Sweet Corn"
+      ],
+      "rating": 4.8,
+      "isPopular": true,
+      "createdAt": "2026-11-19T05:00:20.025Z",
+      "updatedAt": "2026-11-19T05:00:20.025Z"
+    },
+    {
+      "_id": "pza_d086ff5c-a",
+      "name": "Smoky BBQ Paneer Deluxe",
+      "description": "Tender marinated cottage cheese cubes tossed in bourbon smoky BBQ sauce, red onions, charred bell peppers, and cheddar.",
+      "price": 430,
+      "category": "Veg",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+      "ingredients": [
+        "BBQ Paneer",
+        "Smoky BBQ Sauce",
+        "Aged Cheddar",
+        "Red Onions"
+      ],
+      "base": "Hand-Tossed Gourmet",
+      "sauce": "Smoky Bourbon BBQ Sauce",
+      "cheese": "Aged Sharp Cheddar",
+      "veggies": [
+        "Red Onions & Shallots",
+        "Crisp Bell Peppers"
+      ],
+      "rating": 4.7,
+      "isPopular": false,
+      "createdAt": "2026-11-19T05:00:20.026Z",
+      "updatedAt": "2026-11-19T05:00:20.026Z"
+    },
+    {
+      "_id": "pza_7cefbc5b-8",
+      "name": "Fiery Jalapeño Inferno",
+      "description": "For spicy lovers: fiery peri-peri arrabbiata base, spicy pickled jalapeños, black olives, crushed red pepper flakes & stretchy cheese.",
+      "price": 380,
+      "category": "Specialty",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+      "ingredients": [
+        "Spicy Peri-Peri",
+        "Pickled Jalapeños",
+        "Black Olives",
+        "Mozzarella"
+      ],
+      "base": "Classic Thin Crust",
+      "sauce": "Spicy Peri-Peri Arrabbiata",
+      "cheese": "Premium Shredded Mozzarella",
+      "veggies": [
+        "Spicy Pickled Jalapeños",
+        "Spanish Black Olives"
+      ],
+      "rating": 4.8,
+      "isPopular": true,
+      "createdAt": "2026-11-19T05:00:20.026Z",
+      "updatedAt": "2026-11-19T05:00:20.026Z"
+    },
+    {
+      "_id": "pza_4e07ce2f-4",
+      "name": "Truffle & Forest Wild Mushroom",
+      "description": "Earthy butter-sautéed forest mushrooms over creamy roasted garlic alfredo sauce, baby spinach, and shaved Parmigiano.",
+      "price": 460,
+      "category": "Specialty",
+      "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=800&q=80",
+      "ingredients": [
+        "Garlic Alfredo",
+        "Sautéed Mushrooms",
+        "Baby Spinach",
+        "Parmesan"
+      ],
+      "base": "100% Whole Wheat Crust",
+      "sauce": "Creamy Roasted Garlic Alfredo",
+      "cheese": "Shaved Italian Parmesan",
+      "veggies": [
+        "Butter-Sautéed Mushrooms",
+        "Farm Fresh Baby Spinach"
+      ],
+      "rating": 4.9,
+      "isPopular": false,
+      "createdAt": "2026-11-19T05:00:20.027Z",
+      "updatedAt": "2026-11-19T05:00:20.027Z"
+    },
+    {
+      "_id": "pza_5453f36c-9",
+      "name": "Quattro Formaggi (Four Cheese)",
+      "description": "Gourmet dream blend of Mozzarella, aged Cheddar, Fontina, and shaved Parmesan baked on a molten cheese burst base.",
+      "price": 475,
+      "category": "Specialty",
+      "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=80",
+      "ingredients": [
+        "Four Cheese Blend",
+        "Parmesan",
+        "Mozzarella",
+        "Classic Marinara"
+      ],
+      "base": "Ultimate Cheese Burst",
+      "sauce": "San Marzano Classic Marinara",
+      "cheese": "Four Cheese Quattro Blend",
+      "veggies": [],
+      "rating": 4.9,
+      "isPopular": true,
+      "createdAt": "2026-11-19T05:00:20.028Z",
+      "updatedAt": "2026-11-19T05:00:20.028Z"
+    }
+  ],
+  "ingredients": [
+    {
+      "_id": "ing_6970a18c-0",
+      "name": "Classic Thin Crust",
+      "category": "base",
+      "price": 120,
+      "stock": 45,
+      "threshold": 10,
+      "color": "#EAB308",
+      "description": "Ultra-crisp authentic Italian style thin dough rolled to perfection.",
+      "createdAt": "2026-11-19T05:00:20.009Z",
+      "updatedAt": "2026-11-19T05:00:20.009Z"
+    },
+    {
+      "_id": "ing_9ffaca05-6",
+      "name": "Fresh Pan Crust",
+      "category": "base",
+      "price": 140,
+      "stock": 35,
+      "threshold": 10,
+      "color": "#F59E0B",
+      "description": "Thick, fluffy inside with a golden buttery crispy crust.",
+      "createdAt": "2026-11-19T05:00:20.010Z",
+      "updatedAt": "2026-11-19T05:00:20.010Z"
+    },
+    {
+      "_id": "ing_5ef72d2f-7",
+      "name": "Hand-Tossed Gourmet",
+      "category": "base",
+      "price": 150,
+      "stock": 40,
+      "threshold": 10,
+      "color": "#D97706",
+      "description": "Traditional artisan dough hand-stretched for light airy bubbles.",
+      "createdAt": "2026-11-19T05:00:20.011Z",
+      "updatedAt": "2026-11-19T05:00:20.011Z"
+    },
+    {
+      "_id": "ing_1c903fd0-b",
+      "name": "100% Whole Wheat Crust",
+      "category": "base",
+      "price": 160,
+      "stock": 25,
+      "threshold": 8,
+      "color": "#B45309",
+      "description": "Nutrient-rich multigrain dough for a healthier guilt-free bite.",
+      "createdAt": "2026-11-19T05:00:20.011Z",
+      "updatedAt": "2026-11-19T05:00:20.011Z"
+    },
+    {
+      "_id": "ing_540bc56f-5",
+      "name": "Ultimate Cheese Burst",
+      "category": "base",
+      "price": 190,
+      "stock": 12,
+      "threshold": 10,
+      "color": "#FBBF24",
+      "description": "Decadent double crust overflowing with rich melted mozzarella.",
+      "createdAt": "2026-11-19T05:00:20.012Z",
+      "updatedAt": "2026-11-19T05:00:20.012Z"
+    },
+    {
+      "_id": "ing_c09d6081-5",
+      "name": "San Marzano Classic Marinara",
+      "category": "sauce",
+      "price": 40,
+      "stock": 60,
+      "threshold": 12,
+      "color": "#DC2626",
+      "description": "Sun-ripened Italian plum tomatoes simmered with basil and oregano.",
+      "createdAt": "2026-11-19T05:00:20.012Z",
+      "updatedAt": "2026-11-19T05:00:20.012Z"
+    },
+    {
+      "_id": "ing_d53d3273-b",
+      "name": "Spicy Peri-Peri Arrabbiata",
+      "category": "sauce",
+      "price": 50,
+      "stock": 50,
+      "threshold": 10,
+      "color": "#B91C1C",
+      "description": "Fiery bird’s eye chili crushed into rich garlic tomato reduction.",
+      "createdAt": "2026-11-19T05:00:20.013Z",
+      "updatedAt": "2026-11-19T05:00:20.013Z"
+    },
+    {
+      "_id": "ing_3fc0a6c4-5",
+      "name": "Creamy Roasted Garlic Alfredo",
+      "category": "sauce",
+      "price": 55,
+      "stock": 35,
+      "threshold": 10,
+      "color": "#FEF08A",
+      "description": "Velvety parmesan cream sauce infused with roasted slow garlic.",
+      "createdAt": "2026-11-19T05:00:20.014Z",
+      "updatedAt": "2026-11-19T05:00:20.014Z"
+    },
+    {
+      "_id": "ing_95f4c65b-8",
+      "name": "Smoky Bourbon BBQ Sauce",
+      "category": "sauce",
+      "price": 45,
+      "stock": 40,
+      "threshold": 10,
+      "color": "#7F1D1D",
+      "description": "Rich dark molasses, caramelized smoke, and hickory spices.",
+      "createdAt": "2026-11-19T05:00:20.015Z",
+      "updatedAt": "2026-11-19T05:00:20.015Z"
+    },
+    {
+      "_id": "ing_a6a44d8b-3",
+      "name": "Genovese Basil Pesto",
+      "category": "sauce",
+      "price": 60,
+      "stock": 9,
+      "threshold": 10,
+      "color": "#15803D",
+      "description": "Fresh crushed sweet basil, roasted pine nuts, and virgin olive oil.",
+      "createdAt": "2026-11-19T05:00:20.016Z",
+      "updatedAt": "2026-11-19T05:00:20.016Z"
+    },
+    {
+      "_id": "ing_69e8d413-5",
+      "name": "Premium Shredded Mozzarella",
+      "category": "cheese",
+      "price": 70,
+      "stock": 75,
+      "threshold": 15,
+      "color": "#FEF9C3",
+      "description": "Classic mild stretchy curd cheese for the iconic pizza pull.",
+      "createdAt": "2026-11-19T05:00:20.016Z",
+      "updatedAt": "2026-11-19T05:00:20.016Z"
+    },
+    {
+      "_id": "ing_a02100fa-7",
+      "name": "Aged Sharp Cheddar",
+      "category": "cheese",
+      "price": 80,
+      "stock": 40,
+      "threshold": 10,
+      "color": "#FBBF24",
+      "description": "12-month mature cheddar with intense savory sharp bite.",
+      "createdAt": "2026-11-19T05:00:20.017Z",
+      "updatedAt": "2026-11-19T05:00:20.017Z"
+    },
+    {
+      "_id": "ing_e47164df-5",
+      "name": "Four Cheese Quattro Blend",
+      "category": "cheese",
+      "price": 95,
+      "stock": 30,
+      "threshold": 10,
+      "color": "#FDE047",
+      "description": "Gourmet blend of Mozzarella, Fontina, Provolone, and Gorgonzola.",
+      "createdAt": "2026-11-19T05:00:20.017Z",
+      "updatedAt": "2026-11-19T05:00:20.017Z"
+    },
+    {
+      "_id": "ing_ccfbfcbb-0",
+      "name": "Shaved Italian Parmesan",
+      "category": "cheese",
+      "price": 85,
+      "stock": 28,
+      "threshold": 8,
+      "color": "#FEF08A",
+      "description": "Nutty, crystalline aged Parmigiano Reggiano with umami finish.",
+      "createdAt": "2026-11-19T05:00:20.018Z",
+      "updatedAt": "2026-11-19T05:00:20.018Z"
+    },
+    {
+      "_id": "ing_e24b8482-8",
+      "name": "Artisanal Vegan Mozzarella",
+      "category": "cheese",
+      "price": 90,
+      "stock": 20,
+      "threshold": 5,
+      "color": "#F8FAFC",
+      "description": "Cashew & coconut milk dairy-free cheese with smooth molten melt.",
+      "createdAt": "2026-11-19T05:00:20.018Z",
+      "updatedAt": "2026-11-19T05:00:20.018Z"
+    },
+    {
+      "_id": "ing_95ed09ba-1",
+      "name": "Crisp Bell Peppers",
+      "category": "veggie",
+      "price": 35,
+      "stock": 50,
+      "threshold": 10,
+      "color": "#22C55E",
+      "description": "Diced green, yellow, and red crunchy fresh peppers.",
+      "createdAt": "2026-11-19T05:00:20.019Z",
+      "updatedAt": "2026-11-19T05:00:20.019Z"
+    },
+    {
+      "_id": "ing_9949d890-c",
+      "name": "Butter-Sautéed Mushrooms",
+      "category": "veggie",
+      "price": 40,
+      "stock": 45,
+      "threshold": 10,
+      "color": "#A8A29E",
+      "description": "Earthy button mushrooms lightly pan-seared with herb butter.",
+      "createdAt": "2026-11-19T05:00:20.019Z",
+      "updatedAt": "2026-11-19T05:00:20.019Z"
+    },
+    {
+      "_id": "ing_7782fd0d-1",
+      "name": "Red Onions & Shallots",
+      "category": "veggie",
+      "price": 30,
+      "stock": 65,
+      "threshold": 12,
+      "color": "#9333EA",
+      "description": "Sweet, pungent red onion rings sliced crisp and thin.",
+      "createdAt": "2026-11-19T05:00:20.020Z",
+      "updatedAt": "2026-11-19T05:00:20.020Z"
+    },
+    {
+      "_id": "ing_43c17025-3",
+      "name": "Spanish Black Olives",
+      "category": "veggie",
+      "price": 45,
+      "stock": 55,
+      "threshold": 10,
+      "color": "#1E293B",
+      "description": "Tender sliced Mediterranean olives cured in saline and herb oil.",
+      "createdAt": "2026-11-19T05:00:20.020Z",
+      "updatedAt": "2026-11-19T05:00:20.020Z"
+    },
+    {
+      "_id": "ing_073cff48-f",
+      "name": "Spicy Pickled Jalapeños",
+      "category": "veggie",
+      "price": 35,
+      "stock": 40,
+      "threshold": 10,
+      "color": "#16A34A",
+      "description": "Tangy pickled green chili rounds delivering zesty heat.",
+      "createdAt": "2026-11-19T05:00:20.021Z",
+      "updatedAt": "2026-11-19T05:00:20.021Z"
+    },
+    {
+      "_id": "ing_2547f196-d",
+      "name": "Golden Sweet Corn",
+      "category": "veggie",
+      "price": 30,
+      "stock": 50,
+      "threshold": 10,
+      "color": "#FACC15",
+      "description": "Juicy tender sweet corn kernels popping with mild sweetness.",
+      "createdAt": "2026-11-19T05:00:20.021Z",
+      "updatedAt": "2026-11-19T05:00:20.021Z"
+    },
+    {
+      "_id": "ing_912baab6-7",
+      "name": "Farm Fresh Baby Spinach",
+      "category": "veggie",
+      "price": 35,
+      "stock": 8,
+      "threshold": 10,
+      "color": "#14532D",
+      "description": "Tender organic green baby spinach leaves wilted upon baking.",
+      "createdAt": "2026-11-19T05:00:20.022Z",
+      "updatedAt": "2026-11-19T05:00:20.022Z"
+    },
+    {
+      "_id": "ing_98c5aef0-7",
+      "name": "Slow-Roasted Cherry Tomatoes",
+      "category": "veggie",
+      "price": 40,
+      "stock": 35,
+      "threshold": 10,
+      "color": "#EF4444",
+      "description": "Sweet vine tomatoes concentrated with sea salt and garlic.",
+      "createdAt": "2026-11-19T05:00:20.023Z",
+      "updatedAt": "2026-11-19T05:00:20.023Z"
+    }
+  ],
+  "orders": [],
+  "alerts": []
+}

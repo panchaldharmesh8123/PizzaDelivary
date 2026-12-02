@@ -1,0 +1,29 @@
+{
+  "name": "pizza-delivery-platform",
+  "version": "1.0.0",
+  "description": "Production-Grade Pizza Delivery & Inventory Management Platform",
+  "scripts": {
+    "start": "node backend/server.js",
+    "server": "node backend/server.js",
+    "client": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "test:backend": "node backend/test_api.js"
+  },
+  "keywords": [
+    "mern",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "razorpay",
+    "socketio",
+    "node-cron"
+  ],
+  "author": "SliceHaven Gourmet",
+  "license": "ISC",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "@netlify/functions": "^6.1.2",
+    "serverless-http": "^4.0.0"
+  }
+}
